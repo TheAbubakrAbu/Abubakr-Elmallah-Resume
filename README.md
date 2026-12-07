@@ -2,6 +2,8 @@
 
 My résumé, written in LaTeX and built to a clean, ATS-friendly one-page PDF.
 
+[![View the résumé](https://img.shields.io/badge/view-r%C3%A9sum%C3%A9-0D96F6)](https://abubakrelmallah.com/resume/) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white) ![One page](https://img.shields.io/badge/one%20page-6E7781) [![Latest release](https://img.shields.io/github/v/release/TheAbubakrAbu/Abubakr-Elmallah-Resume?color=0D96F6)](https://github.com/TheAbubakrAbu/Abubakr-Elmallah-Resume/releases/latest) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Abubakr-Elmallah-Resume?color=97CA00)](LICENSE)
+
 ## Build
 
 The build script auto-detects whichever LaTeX engine you have
